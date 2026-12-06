@@ -1,6 +1,6 @@
 {
   "project": "JF AUTODETAILING WEBSITE",
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-06",
   "status": "responsive static website preview; pricing and service-time refinement in progress",
   "technology": {
     "html": "static multi-page HTML",
@@ -141,7 +141,8 @@
     "Keep bookings as enquiries; do not imply instant confirmation.",
     "Keep the existing 50% deposit notice for paint correction/machine polishing and ceramic coating.",
     "Do not imply the existing general starting prices are confirmed for every new size/package combination.",
-    "Deliver website changes as delta ZIPs unless a complete project archive is requested."
+    "Deliver website changes as delta ZIPs unless a complete project archive is requested.",
+    "Do not delete existing image assets when applying a delta update unless their references have been checked."
   ],
   "key_files": {
     "pricing": "pricing.html",
@@ -154,7 +155,7 @@
     "site_configuration": "assets/js/site-config.js",
     "handoff": "PROJECT-HANDOFF.md",
     "latest_update_notes": "UPDATE-NOTES-2026-11-30.md",
-    "cleanup_note": "REMOVE-UNUSED-ASSETS.txt"
+    "cleanup_note": "REMOVE-UNUSED-ASSETS.txt (no deletion required for this update)"
   },
   "optional_extras": [
     {
@@ -184,15 +185,5 @@
       "price": "£5 off each friend"
     }
   ],
-  "removed_legacy_assets": [
-    "assets/images/favicon-car-16.png",
-    "assets/images/favicon-car-32.png",
-    "assets/images/favicon-car-180.png",
-    "assets/images/favicon-car-512.png",
-    "assets/images/favicon-car.ico",
-    "assets/images/favicon-car.svg",
-    "assets/images/hero-ceramic.webp",
-    "assets/images/jf-logo-2024.webp",
-    "assets/images/jf-logo.png"
-  ]
+  "removed_legacy_assets": []
 }

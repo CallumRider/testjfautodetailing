@@ -1,23 +1,5 @@
-JF Auto Detailing — manual cleanup note
+JF Auto Detailing — asset note for this update
 
-The following unused files were removed from the clean project snapshot on 30 November 2026. If updating an existing GitHub repository by extracting the delta ZIP over it, delete these old files manually if they still exist:
-
-assets/images/favicon-car-16.png
-assets/images/favicon-car-32.png
-assets/images/favicon-car-180.png
-assets/images/favicon-car-512.png
-assets/images/favicon-car.ico
-assets/images/favicon-car.svg
-assets/images/hero-ceramic.webp
-assets/images/jf-logo-2024.webp
-assets/images/jf-logo.png
-
-Do not delete the current approved logo or favicon files:
-- assets/images/jf-mark-transparent.webp
-- assets/images/jf-mark-transparent.png
-- assets/images/favicon-jf.ico
-- assets/images/favicon-jf.svg
-- assets/images/favicon-jf-16.png
-- assets/images/favicon-jf-32.png
-- assets/images/favicon-jf-180.png
-- assets/images/favicon-jf-512.png
+Do not delete any existing image, logo or favicon files when applying this update.
+This update changes the HTML, shared stylesheet and JavaScript only; the existing
+image assets are retained and remain in use by the website.
