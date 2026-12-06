@@ -1,0 +1,19 @@
+JF AUTO DETAILING — PRICING & SERVICES MAINTENANCE UPDATE
+
+INSTALLATION
+1. Extract this ZIP.
+2. Open the jf-autodetailing-work folder inside it.
+3. Upload/overwrite the included files into the matching paths in the existing GitHub repository.
+4. Do not replace the whole repository with this delta ZIP; it contains changed and newly added files only.
+5. Follow REMOVE-UNUSED-ASSETS.txt for the legacy assets that should be deleted from the repository.
+
+WHAT CHANGED
+- Added client-confirmed service time estimates to the homepage, services, pricing and FAQ pages.
+- Added a package selector for 1-step / 2-step paint correction and 2-, 3- and 4-year ceramic coatings.
+- Added Small / Medium / Large vehicle-size choices and a Not sure option.
+- Added package enquiry handoff into the SMS booking form.
+- Clearly marked package prices and working times as awaiting client confirmation; no missing values have been invented.
+- Updated shared styling, handoff notes and project state documentation.
+
+IMPORTANT
+Existing guide prices are retained as previously supplied. The £130 machine-polishing and £110 two-year ceramic-coating guide prices are not presented as confirmed prices for every size/package combination. Final ranges and specialist-service times remain pending from the client.

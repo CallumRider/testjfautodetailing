@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Request a JF Auto Detailing booking in Marks Tey by preparing a text message with your vehicle and preferred service.">
+<meta name="theme-color" content="#050709">
+<title>Book Now | JF Auto Detailing</title>
+<link rel="icon" href="assets/images/favicon-jf.ico?v=11" sizes="any">
+<link rel="icon" href="assets/images/favicon-jf-32.png?v=11" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/favicon-jf-180.png?v=11" sizes="180x180">
+
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/style.css?v=12">
+<script defer src="assets/js/site-config.js?v=10"></script>
+<script defer src="assets/js/script.js?v=11"></script>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html" aria-label="JF Auto Detailing homepage">
+      <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="1536" height="1024" alt="JF Auto Detailing">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span></button>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links" id="main-navigation"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li class="nav-socials"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.63 21v-7.02h2.36l.35-2.74h-2.71V9.49c0-.79.22-1.33 1.35-1.33H16.1V5.72c-.2-.03-.92-.09-1.76-.09-1.74 0-2.94 1.06-2.94 3v2.61H9v2.74h2.4V21h2.23Z"></path></svg><span class="sr-only">Facebook</span></a></li><li class="nav-cta"><a class="btn btn-primary" href="booking.html">Book Now</a></li></ul>
+    </nav>
+  </div>
+</header><main id="main-content">
+<section class="page-hero"><div class="container"><span class="eyebrow">Book Now</span><h1>Arrange a time that works for you.</h1><p>Complete the details below and the website will prepare a text message for JF. For paint correction and ceramic coating, you can also choose the package and vehicle size.</p></div></section>
+<section class="section"><div class="container form-shell">
+  <form class="form-card reveal" id="booking-form" data-booking-form>
+    <div class="form-grid">
+      <div class="form-group"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Enter your name"></div>
+      <div class="form-group"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Enter your phone number"></div>
+      <div class="form-group full"><label for="vehicle">Vehicle make and model</label><input id="vehicle" name="vehicle" required placeholder="For example: Ford Fiesta"></div>
+      <div class="form-group full"><label for="service">Service</label><select id="service" name="service" required>
+        <option value="">Choose a service</option>
+        <option value="Exterior Valet">Exterior Valet</option><option value="Interior Valet">Interior Valet</option><option value="Full Valet">Full Valet</option><option value="Interior Detail (Deep Interior Clean)">Interior Detail (Deep Interior Clean)</option><option value="Seat Extraction">Seat Extraction</option><option value="Floor Mat Extraction">Floor Mat Extraction</option><option value="Engine Bay Detail">Engine Bay Detail</option><option value="Clay Bar Decontamination">Clay Bar Decontamination</option><option value="Paint Correction / Machine Polishing">Paint Correction / Machine Polishing</option><option value="Ceramic Coating">Ceramic Coating</option>
+      </select></div>
+      <div class="form-group" data-paint-step-wrap hidden><label for="paint-step">Paint correction type</label><select id="paint-step" name="paintStep"><option value="">Choose a correction type</option><option value="1-step">1-step paint correction</option><option value="2-step">2-step paint correction</option></select></div>
+      <div class="form-group" data-coating-term-wrap hidden><label for="coating-term">Ceramic coating protection</label><select id="coating-term" name="coatingTerm"><option value="">Choose protection length</option><option value="2-year">2-year coating</option><option value="3-year">3-year coating</option><option value="4-year">4-year coating</option></select></div>
+      <div class="form-group" data-vehicle-size-wrap hidden><label for="vehicle-size">Vehicle size</label><select id="vehicle-size" name="vehicleSize"><option value="">Choose vehicle size</option><option value="Small">Small</option><option value="Medium">Medium</option><option value="Large">Large</option><option value="Not sure — please advise">Not sure — please advise</option></select></div>
+      <fieldset class="form-group full"><legend>Optional extras</legend><div class="checkbox-grid">
+        <label class="check"><input type="checkbox" name="extras" value="Spray Sealant">Spray Sealant</label>
+        <label class="check"><input type="checkbox" name="extras" value="Headlight Restoration">Headlight Restoration</label>
+        <label class="check"><input type="checkbox" name="extras" value="Pet Hair Removal">Pet Hair Removal</label>
+        <label class="check"><input type="checkbox" name="extras" value="Excessive Mud / Sand Surcharge">Mud / Sand Surcharge</label>
+      </div></fieldset>
+      <div class="form-group"><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
+      <div class="form-group"><label for="time">Preferred time</label><input id="time" name="time" type="text" required placeholder="Morning, afternoon or a time"></div>
+      <div class="form-group full"><label for="notes">Anything JF should know?</label><textarea id="notes" name="notes" placeholder="Tell JF about the condition of the vehicle or the result you want"></textarea></div>
+    </div>
+    <div class="deposit-alert"><strong>50% deposit required.</strong> Paint correction / machine polishing and ceramic coating require a 50% deposit.</div>
+    <div class="form-actions"><p class="small">Submitting prepares a text message on your device.</p><button class="btn btn-primary" type="submit">Prepare Text Message</button></div>
+  </form>
+  <aside class="side-panel reveal"><span class="section-kicker">What happens next</span><h3>A personal reply from JF.</h3><ul>
+    <li>Your text opens with the booking details already filled in.</li>
+    <li>Send the message to 07718 823290.</li>
+    <li>JF replies and agrees a suitable date and time with you.</li>
+    <li>Drop the vehicle off in Marks Tey and collect it when complete.</li>
+  </ul><div class="form-note">Access to a hose tap and an electrical plug for the extension cable is required. If the weather is unsuitable, the booking can be rearranged.</div></aside>
+</div></section>
+</main><div class="mobile-actions" aria-label="Quick contact actions">
+  <a class="btn btn-secondary" data-phone-link href="tel:+447718823290">Call</a>
+  <a class="btn btn-primary" data-sms-link href="sms:+447718823290">Text JF</a>
+</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="index.html" aria-label="JF Auto Detailing homepage">
+          <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="1536" height="1024" alt="JF Auto Detailing" loading="lazy">
+        </a>
+        <p data-config-text="footerDescription">Drop-off valeting and detailing in Marks Tey.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="gallery.html">Results</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="about.html">About JF</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact">
+          <a data-phone-link href="tel:+447718823290">07718 823290</a>
+          <span>Marks Tey, Essex</span>
+          <span>Flexible times arranged directly</span>
+          <span>Cash or bank transfer</span>
+        </div>
+        <div class="social-row"><a class="social-icon" data-social="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.25" y="3.25" width="17.5" height="17.5" rx="4.75"></rect><circle cx="12" cy="12" r="4.1"></circle><circle cx="17.55" cy="6.45" r="1.05"></circle></svg><span class="sr-only">Instagram</span></a><a class="social-icon" data-social="tiktok" href="#" aria-label="TikTok"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.7 3.2c.34 1.9 1.37 3.09 3.27 3.77.63.22 1.28.33 1.93.34v2.48a8.17 8.17 0 0 1-4.1-1.08v5.62a5.8 5.8 0 1 1-5.8-5.79c.33 0 .65.03.96.08v2.53a3.28 3.28 0 0 0-.96-.14 3.31 3.31 0 1 0 3.31 3.32V3.2h1.39Z"></path></svg><span class="sr-only">TikTok</span></a><a class="social-icon" data-social="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13.63 21v-7.02h2.36l.35-2.74h-2.71V9.49c0-.79.22-1.33 1.35-1.33H16.1V5.72c-.2-.03-.92-.09-1.76-.09-1.74 0-2.94 1.06-2.94 3v2.61H9v2.74h2.4V21h2.23Z"></path></svg><span class="sr-only">Facebook</span></a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> JF Auto Detailing.</span>
+      <span>Established 2024 · Marks Tey</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
