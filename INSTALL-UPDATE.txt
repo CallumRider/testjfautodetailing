@@ -1,0 +1,18 @@
+JF AUTO DETAILING — BOOKING & GALLERY UPDATE
+
+This is an incremental update for the existing JF Auto Detailing test repository. It is NOT a complete website ZIP.
+
+HOW TO INSTALL
+1. Download and extract this ZIP.
+2. Open the extracted folder.
+3. Upload the contents inside it directly into the ROOT of your existing GitHub repository — the same level as index.html.
+4. Allow the two HTML pages to be replaced when GitHub asks. The new CSS, JavaScript and image files will be added in their matching assets folders.
+5. Commit the changes and refresh the GitHub Pages website.
+
+IMPORTANT
+- Do not delete the existing website files or image assets.
+- Keep the existing assets/css/style.css, assets/js/script.js, assets/js/site-config.js and all existing gallery images.
+- The booking form still prepares a text message to JF. It does not automatically confirm or store bookings online.
+- The price estimator follows the current Pricing page. “From” prices remain starting estimates, and unconfirmed ceramic coating prices are not guessed.
+
+See UPDATE-NOTES-2026-12-07.md for the changes included.
