@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="assets/images/favicon-jf-180.png?v=11" sizes="180x180">
 
 <script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="assets/css/style.css?v=14">
+<link rel="stylesheet" href="assets/css/style.css?v=15">
 <script defer src="assets/js/site-config.js?v=11"></script>
 <script defer src="assets/js/script.js?v=12"></script>
 </head><body>
@@ -19,7 +19,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a class="logo" href="index.html" aria-label="JF Auto Detailing homepage">
-      <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="1536" height="1024" alt="JF Auto Detailing">
+      <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="602" height="146" alt="JF Auto Detailing">
     </a>
     <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><span></span></button>
     <nav aria-label="Main navigation">
@@ -41,8 +41,9 @@
       <tr><td>Floor Mat Extraction</td><td>Extraction clean for each floor mat</td><td>£10 each</td><td>Depends on condition and number of mats</td></tr>
       <tr><td>Engine Bay Detail</td><td>Engine bay cleaned and dressed</td><td>£20</td><td>20–30 minutes</td></tr>
       <tr><td>Clay Bar Decontamination</td><td>Removal of bonded contaminants from paintwork</td><td>From £30</td><td>20–30 minutes</td></tr>
-      <tr><td>Machine Polishing / Paint Correction</td><td>1-step and 2-step options, each available for small, medium and large vehicles</td><td>From £130</td><td>To be confirmed after vehicle assessment</td></tr>
-      <tr><td>Ceramic Coating</td><td>2-, 3- and 4-year options, each available for small, medium and large vehicles</td><td>2-year from £110; 3- and 4-year pricing to be confirmed</td><td>To be confirmed after vehicle assessment</td></tr>
+      <tr><td>1-Step Paint Correction</td><td>Gloss enhancement and light paint-defect reduction; small, medium and large vehicles</td><td>£130–£170</td><td>3–6 hours, depending on vehicle size</td></tr>
+      <tr><td>Multi-Stage Paint Correction</td><td>More intensive correction; small, medium and large vehicles</td><td>£230–£290</td><td>6–12 hours, depending on vehicle size</td></tr>
+      <tr><td>Ceramic Coating</td><td>2-, 3- and 4-year protection options; small, medium and large vehicle estimates</td><td>£110–£220</td><td>Approx. 1 hour 30 minutes</td></tr>
     </tbody>
   </table></div>
 </div></section>
@@ -63,7 +64,7 @@
         <select id="package-step">
           <option value="">Choose a correction type</option>
           <option value="1-step">1-step paint correction</option>
-          <option value="2-step">2-step paint correction</option>
+          <option value="2-step">Multi-stage paint correction</option>
         </select>
       </div>
       <div class="form-group" data-package-term-wrap hidden>
@@ -81,7 +82,7 @@
           <option value="">Choose vehicle size</option>
           <option value="Small">Small</option>
           <option value="Medium">Medium</option>
-          <option value="Large">Large</option><option value="Not sure — please advise">Not sure — please advise</option>
+          <option value="Large">Large</option>
         </select>
       </div>
     </div>
@@ -92,8 +93,8 @@
         <p data-package-description>Select the service, then choose the relevant stage or coating length and your vehicle size.</p>
       </div>
       <div class="package-stats">
-        <div class="package-stat"><span>Price range</span><strong data-package-price>To be confirmed</strong></div>
-        <div class="package-stat"><span>Estimated time</span><strong data-package-time>To be confirmed</strong></div>
+        <div class="package-stat"><span>Price range</span><strong data-package-price>—</strong></div>
+        <div class="package-stat"><span>Estimated time</span><strong data-package-time>—</strong></div>
       </div>
     </div>
     <div class="package-actions"><button class="btn btn-primary" type="button" data-package-continue disabled>Choose all options to continue</button></div>
@@ -125,7 +126,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a class="logo footer-logo" href="index.html" aria-label="JF Auto Detailing homepage">
-          <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="1536" height="1024" alt="JF Auto Detailing" loading="lazy">
+          <img class="logo-img" src="assets/images/jf-mark-transparent.webp" width="602" height="146" alt="JF Auto Detailing" loading="lazy">
         </a>
         <p data-config-text="footerDescription">Drop-off valeting and detailing in Marks Tey.</p>
       </div>
@@ -157,5 +158,6 @@
     </div>
   </div>
 </footer>
+<script defer src="assets/js/package-estimator.js?v=1"></script>
 </body>
 </html>
