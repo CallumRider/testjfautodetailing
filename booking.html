@@ -11,11 +11,12 @@
 <link rel="apple-touch-icon" href="assets/images/favicon-jf-180.png?v=11" sizes="180x180">
 
 <script>document.documentElement.classList.add('js');</script>
-<link rel="stylesheet" href="assets/css/style.css?v=15">
+<link rel="stylesheet" href="assets/css/style.css?v=16">
 <link rel="stylesheet" href="assets/css/booking.css?v=3">
 <script defer src="assets/js/site-config.js?v=11"></script>
 <script defer src="assets/js/script.js?v=12"></script>
 <script defer src="assets/js/booking.js?v=1"></script>
+<script defer src="assets/js/booking-message.js?v=1"></script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
@@ -94,15 +95,21 @@
       <p class="booking-estimate-footnote" data-estimate-footnote>Prices are guide estimates. JF will confirm the final quote before agreeing the booking.</p>
     </section>
     <div class="deposit-alert" data-deposit-alert hidden><strong>50% deposit required.</strong> Paint correction and ceramic coating require a 50% deposit.</div>
-    <div class="form-actions"><p class="booking-submit-note">This prepares a text message on your device. Your booking is only confirmed once JF replies and agrees the date and time.</p><button class="btn btn-primary" type="submit">Prepare Booking Text</button></div>
+    <div class="form-actions"><p class="booking-submit-note">Your message opens in WhatsApp on desktop or Messages on iPhone/iPad. Your booking is only confirmed once JF replies and agrees the date and time.</p><button class="btn btn-primary" type="submit">Send WhatsApp Message</button></div>
+    <div class="booking-message-fallback" id="booking-message-fallback">
+      <strong>If your <span data-message-app>WhatsApp</span> message does not open</strong>
+      <p>Copy the booking message below, open <span data-message-app>WhatsApp</span> or Messages yourself, and send it to <a href="tel:+447718823290">07718 823290</a>.</p>
+      <button class="btn btn-secondary" type="button" id="copy-booking-message">Copy booking message</button>
+      <textarea id="booking-message-preview" rows="7" readonly hidden aria-label="Booking message to copy"></textarea>
+    </div>
   </form>
 
   <aside class="side-panel booking-side-card">
     <span class="section-kicker">What happens next</span><h3>A simple booking process.</h3>
     <ol class="booking-steps">
       <li><span>Choose your service and check the estimate.</span></li>
-      <li><span>Press the button to open a text with your details filled in.</span></li>
-      <li><span>Send the text to 07718 823290.</span></li>
+      <li><span>Press the button to open WhatsApp on desktop or Messages on iPhone/iPad, with your details filled in.</span></li>
+      <li><span>Send your message to 07718 823290. If it does not open, use the copy-message instructions below the form.</span></li>
       <li><span>JF will reply and agree a suitable date and time with you.</span></li>
       <li><span>Drop the vehicle off in Marks Tey and collect it when complete.</span></li>
     </ol>

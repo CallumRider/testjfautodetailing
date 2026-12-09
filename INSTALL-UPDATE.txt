@@ -1,11 +1,9 @@
-INSTALL THIS FINAL UPDATE
-
-This is an incremental update for the existing JF Auto Detailing website.
+INSTALL THIS INCREMENTAL UPDATE
 
 1. Extract this ZIP.
 2. Upload everything inside directly to the root of your existing GitHub repository.
 3. Replace matching files when GitHub asks.
-4. Keep all existing assets/images and assets/js files. This ZIP adds package-estimator.js and booking-price-overrides.js but does not replace your existing booking.js or script.js.
-5. Commit and refresh your test website. Use Ctrl + F5 if old styling is cached.
+4. Keep all existing assets/images and existing JavaScript files. This update adds assets/js/booking-message.js; it does not replace booking.js or script.js.
+5. Commit and refresh the test website. Use Ctrl + F5 if old styling is cached.
 
-The package estimator is loaded by pricing.html. Ceramic coating medium-vehicle figures are midpoint estimates, not client-confirmed prices.
+This update is for the existing website and is not a full-site ZIP.
