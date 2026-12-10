@@ -598,3 +598,33 @@ textarea{min-height:140px;resize:vertical}
 @media (max-width:640px){
   .menu-toggle{flex-basis:42px;margin-left:auto}
 }
+
+
+/* Customer reviews and homepage review preview */
+.reviews-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem;align-items:end;margin-bottom:2.2rem}
+.reviews-heading h2{margin-bottom:.8rem}
+.reviews-heading p{max-width:58ch}
+.review-summary{display:grid;gap:.35rem;min-width:220px;padding:1.15rem 1.35rem;border:1px solid var(--orange-line);background:linear-gradient(135deg,rgba(245,130,32,.12),rgba(255,255,255,.025));border-radius:8px}
+.review-summary-stars,.review-stars{color:var(--orange-bright);font-size:1.15rem;letter-spacing:.16em;line-height:1.2}
+.review-summary strong{font-family:var(--display);font-size:1rem;color:#fff}
+.review-summary>span:last-child{font-size:.78rem;color:var(--muted)}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.review-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.review-card{display:flex;flex-direction:column;min-width:0;min-height:100%;padding:1.45rem;background:linear-gradient(155deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);border-top:2px solid var(--orange);border-radius:8px}
+.review-stars{margin-bottom:1rem}
+.review-quote{margin:0;color:#e1e5e9;font-size:.96rem;line-height:1.72}
+.review-attribution{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-top:auto;padding-top:1.25rem}
+.review-attribution strong{font-family:var(--display);font-size:.92rem;color:#fff}
+.review-attribution span{color:var(--muted);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.review-more{justify-content:center;margin-top:1.8rem}
+@media(max-width:900px){
+  .review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reviews-heading{grid-template-columns:1fr;align-items:start}
+  .review-summary{width:min(100%,320px)}
+}
+@media(max-width:640px){
+  .review-grid,.review-preview-grid{grid-template-columns:1fr}
+  .review-card{padding:1.3rem}
+  .review-attribution{align-items:flex-start;flex-direction:column;gap:.2rem}
+  .review-more .btn{width:100%}
+}
