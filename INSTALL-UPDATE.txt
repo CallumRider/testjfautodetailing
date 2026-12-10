@@ -1,9 +1,9 @@
-INSTALL THIS INCREMENTAL UPDATE
+JF AUTO DETAILING — REVIEWS UPDATE
 
 1. Extract this ZIP.
-2. Upload everything inside directly to the root of your existing GitHub repository.
+2. Upload the files and folders inside directly into the ROOT of your existing GitHub website repository.
 3. Replace matching files when GitHub asks.
-4. Keep all existing assets/images and existing JavaScript files. This update adds assets/js/booking-message.js; it does not replace booking.js or script.js.
-5. Commit and refresh the test website. Use Ctrl + F5 if old styling is cached.
+4. Keep all existing image files and JavaScript files; they are not included because this update does not change them.
+5. Commit the changes, then hard-refresh the website (Ctrl + F5).
 
-This update is for the existing website and is not a full-site ZIP.
+The update adds the full customer reviews page, a homepage review preview, Reviews navigation/footer links, and responsive styling.
